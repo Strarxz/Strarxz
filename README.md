@@ -1,16 +1,15 @@
-## Hi there 👋
+<h2 align="center">Welcome to my profile!</h2>
+<br>
 
-<!--
-**Strarxz/Strarxz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img src="https://github.com/user-attachments/assets/c11cec58-720b-4b6c-b1e7-520c43597471" alt="Profile" align="left" width="30%">
+
+```bash
+-------------------------------------------------------------
+> whoami
+Username: Nanda
+Education: Computer engineering @ UFRPE
+Languages: Python, JavaScript
+Interests: Ethical hacking, game development
+-------------------------------------------------------------
