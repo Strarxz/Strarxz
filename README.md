@@ -10,6 +10,6 @@
 > whoami
 Username: Nanda
 Education: Computer engineering @ UFRPE
-Languages: Python, JavaScript
+Languages: Python, JavaScript, C
 Interests: Ethical hacking, game development
 -------------------------------------------------------------
